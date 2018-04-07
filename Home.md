@@ -3,6 +3,7 @@
 * iTunes Launch
 * iTunes Quit
 * iTunes Toggle
+
 * iTunes Play
 * iTunes Pause
 * iTunes PlayPause
@@ -10,6 +11,7 @@
 * iTunes Next
 * iTunes Previous
 * iTunes Back
+
 * iTunes Set Volume
 * iTunes Increase Volume
 * iTunes Decrease Volume
@@ -20,12 +22,15 @@
 * iTunes Fade Volume Down
 * iTunes Fade Volume to Variable Value
 * iTunes Stop Fade
+
 * iTunes Play Playlist
 * iTunes Play Playlist Shuffled
 * iTunes Current Playlist to Variable
 * iTunes Play Playlist from Variable
+
 * iTunes Play Single Track by Playlist+Number
 * iTunes Play Single Track by Playlist+Name
+
 * iTunes Shuffle On
 * iTunes Shuffle Off
 * iTunes Shuffle Toggle
@@ -36,11 +41,13 @@
 * iTunes Shuffle Mode Groupings
 * iTunes Shuffle Mode to Variable
 * iTunes Shuffle Mode from Variable
+
 * iTunes Repeat Off
 * iTunes Repeat One
 * iTunes Repeat All
 * iTunes Repeat to Variable
 * iTunes Repeat from Variable
+
 * iTunes EQ On
 * iTunes EQ Off
 * iTunes EQ Toggle
@@ -49,6 +56,7 @@
 * iTunes Set EQ Preset
 * iTunes Current EQ Preset to Variable
 * iTunes Current EQ Preset from Variable
+
 * iTunes Airplay Device Status
 * iTunes Airplay Activate Device
 * iTunes Airplay Deactivate Device
@@ -57,7 +65,9 @@
 * iTunes Airplay Devices Group
 * iTunes Airplay Devices to Variable
 * iTunes Airplay Devices from Variable
+
 * iTunes Current Settings to Variable
 * iTunes Current Settings from Variable
+
 * iTunes Play Applescript Specifier
 * iTunes Execute Applescript Text
