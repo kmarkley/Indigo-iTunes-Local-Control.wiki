@@ -21,8 +21,11 @@
 * iTunes Fade Volume to Variable Value
 * iTunes Stop Fade
 * iTunes Play Playlist
+* iTunes Play Playlist Shuffled
 * iTunes Current Playlist to Variable
 * iTunes Play Playlist from Variable
+* iTunes Play Single Track by Playlist+Number
+* iTunes Play Single Track by Playlist+Name
 * iTunes Shuffle On
 * iTunes Shuffle Off
 * iTunes Shuffle Toggle
@@ -56,3 +59,5 @@
 * iTunes Airplay Devices from Variable
 * iTunes Current Settings to Variable
 * iTunes Current Settings from Variable
+* iTunes Play Applescript Specifier
+* iTunes Execute Applescript Text
