@@ -1,19 +1,15 @@
 ## Defined Actions
 
-* iTunes Launch  
-* iTunes Quit  
-* iTunes Toggle  
-
-
-* iTunes Play  
-* iTunes Pause  
-* iTunes PlayPause  
-* iTunes Stop  
-* iTunes Next  
-* iTunes Previous  
-* iTunes Back  
-
-
+* iTunes Launch
+* iTunes Quit
+* iTunes Toggle
+* iTunes Play
+* iTunes Pause
+* iTunes PlayPause
+* iTunes Stop
+* iTunes Next
+* iTunes Previous
+* iTunes Back
 * iTunes Set Volume
 * iTunes Increase Volume
 * iTunes Decrease Volume
