@@ -30,7 +30,7 @@
 
 * iTunes Play Single Track by Playlist+Number
 * iTunes Play Single Track by Playlist+Name
-* Play Single Random Track from Playlist
+* iTunes Play Single Random Track from Playlist
 
 * iTunes Shuffle On
 * iTunes Shuffle Off
