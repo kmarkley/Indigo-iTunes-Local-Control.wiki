@@ -11,6 +11,7 @@
 * iTunes Next
 * iTunes Previous
 * iTunes Back
+.
 * iTunes Set Volume
 * iTunes Increase Volume
 * iTunes Decrease Volume
@@ -29,6 +30,7 @@
 
 * iTunes Play Single Track by Playlist+Number
 * iTunes Play Single Track by Playlist+Name
+* Play Single Random Track from Playlist
 
 * iTunes Shuffle On
 * iTunes Shuffle Off
